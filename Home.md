@@ -11,7 +11,7 @@
 SharpGPT allows you to effortlessly interact with a wide range of language models, including but not limited to:
 - [ChatGPT](https://openai.com/chatgpt): Engage in natural language conversations with your applications.
 - [GigaChat](https://gigachat.app/): Collaborate with Sber's GigaChat model.
-- [FractalGPT](https://fractaltech.ru/): Access numerous models and agents developed under our FractalGPT project.
+- [FractalGPT](https://fractalgpt.ru/): Access numerous models and agents developed under our FractalGPT project.
 
 ### Text Manipulation
 Our library provides tools for various text-related tasks, such as:
